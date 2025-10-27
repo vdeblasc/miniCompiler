@@ -1,0 +1,38 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDEs and editors
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# Compiled class files
+*.class
+
+# Logs
+*.log
+
+# Distribution / packages
+*.jar
+*.war
+*.ear
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+
+# IntelliJ specific
+out/
+
+# Eclipse specific
+bin/
+
+# OneDrive temp files
+~$*
